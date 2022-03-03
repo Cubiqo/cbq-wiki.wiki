@@ -1,1 +1,1 @@
-Welcome to the cbq-wiki wiki!
+Wiki del Sistema Académico.
